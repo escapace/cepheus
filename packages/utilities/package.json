@@ -58,7 +58,7 @@
   "peerDependencies": {
     "cepheus": "workspace:*",
     "coastal": "^0.4.0",
-    "es-toolkit": "^1.39.8"
+    "es-toolkit": "^1.54.0"
   },
   "private": false,
   "publishConfig": {
